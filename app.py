@@ -168,7 +168,7 @@ if ficheiro is not None:
                 label="Descarregar relatório HTML",
                 data=relatorio_html,
                 file_name="relatorio.html",
-                mime="text/html"
+               mime="text/html"
             )
 
             st.subheader("Comparação")
